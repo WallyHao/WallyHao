@@ -1,21 +1,21 @@
 <p align="center">
-  <img src="./assets/type-specimen.svg" alt="WallyHao — evolutionary algorithms at SUSTech" width="100%" />
+  <img src="./assets/type-specimen.svg" alt="WallyHao — Evolutionary Computation at SUSTech" width="100%" />
 </p>
 
 ### colophon
 
-I'm WallyHao, a third-year undergraduate in the Department of Computer Science and Engineering at the Southern University of Science and Technology (SUSTech). I previously worked on the algorithms team at SUSTech Robocon ARES.
+I'm WallyHao, a third-year undergraduate studying Computer Science and Engineering at the Southern University of Science and Technology (SUSTech).
 
-I study selection pressure in evolutionary algorithms. When two permutations have the same fitness, one may be more likely to improve after mutation. I’m interested in how that difference affects the chances of finding both optima on a two-peak landscape.
+My academic interests lie in evolutionary computation, particularly the computational complexity analysis of evolutionary algorithms. I enjoy understanding how algorithms behave and establishing theoretical guarantees for their performance.
 
-### competition
+Outside of research, I spend much of my time exploring Linux and building my own computing environment with NixOS. I'm particularly interested in declarative configuration, reproducible environments, and the design of lightweight, composable tools.
 
-With SUSTech Robocon ARES, I received a national second prize in the main competition in both the 2025 and 2026 Robocon seasons.
+I was previously a member of the SUSTech Robocon ARES algorithm team, where I gained practical experience in robotic perception, autonomous control, and integrating algorithms into physical systems.
 
 ### selected work
 
-- [**AlignGrasp**](https://github.com/WallyHao/align-grasp) — a ROS 2 action that uses LiDAR and range sensors to align a gripper and pick up an object.
-- [**RoboMind**](https://github.com/WallyHao/robo-mind) — a simulated robot that follows natural language instructions. A language model breaks each instruction into steps for the robot to execute.
+- [**AlignGrasp**](https://github.com/WallyHao/align-grasp) — A ROS 2 action for autonomous grasping. It combines 2D LiDAR scans and range measurements to align the gripper with a target, pick it up, and retreat.
+- [**RoboMind**](https://github.com/WallyHao/robo-mind) — A robot control system for simulation. A language model turns instructions into a sequence of tasks, and a separate process executes them in a physics simulator.
 
 ### sharing
 
