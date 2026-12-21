@@ -14,8 +14,8 @@ I was previously a member of the SUSTech Robocon ARES algorithm team, where I ga
 
 ### selected work
 
-- [**AlignGrasp**](https://github.com/WallyHao/align-grasp) — A ROS 2 action for autonomous grasping. It combines 2D LiDAR scans and range measurements to align the gripper with a target, pick it up, and retreat.
-- [**RoboMind**](https://github.com/WallyHao/robo-mind) — A robot control system for simulation. A language model turns instructions into a sequence of tasks, and a separate process executes them in a physics simulator.
+- [**Koru**](https://github.com/WallyHao/koru-nixos-dotfiles) — My laptop’s NixOS and Home Manager configuration, covering system services, desktop settings, and development tools.
+- [**luapick**](https://github.com/WallyHao/luapick) — A terminal picker written in Rust. Lua scripts define what to list and which actions to offer, so different command-line tools can share the same search and preview interface.
 
 ### sharing
 
