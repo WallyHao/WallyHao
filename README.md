@@ -1,14 +1,12 @@
 <p align="center">
-  <img src="./assets/type-specimen.svg" alt="WallyHao — embodied intelligence and evolutionary computation at SUSTech" width="100%" />
+  <img src="./assets/type-specimen.svg" alt="WallyHao — evolutionary algorithms at SUSTech" width="100%" />
 </p>
 
 ### colophon
 
-I'm WallyHao, a third-year undergraduate in the Department of Computer Science and Engineering at the Southern University of Science and Technology (SUSTech). I am a former member of the SUSTech Robocon ARES algorithm team.
+I'm WallyHao, a third-year undergraduate in the Department of Computer Science and Engineering at the Southern University of Science and Technology (SUSTech). I previously worked on the algorithms team at SUSTech Robocon ARES.
 
-My engineering interests lie in embodied intelligence. I have worked with vision-language-action models, SLAM, and perception, and have recently begun exploring training and simulation for legged robots. My research focuses on the computational complexity analysis of evolutionary algorithms.
-
-I appreciate small, well-designed open-source projects and build tools that are clear to understand, comfortable to use, and practical to maintain.
+I study selection pressure in evolutionary algorithms. When two permutations have the same fitness, one may be more likely to improve after mutation. I’m interested in how that difference affects the chances of finding both optima on a two-peak landscape.
 
 ### competition
 
@@ -16,13 +14,8 @@ With SUSTech Robocon ARES, I received a national second prize in the main compet
 
 ### selected work
 
-- [**Folio**](https://github.com/WallyHao/folio-nixos-config) — a modular NixOS and Home Manager environment for daily use, training, and deployment.
-- [**AlignGrasp**](https://github.com/WallyHao/align-grasp) — millimeter-level alignment perception and autonomous grasping for a ROS 2 robot.
-- [**RoboMind**](https://github.com/WallyHao/robo-mind) — embodied robot control combining language-model planning, visual perception, and simulation in a dual-process architecture.
-
-### tools & interests
-
-Embodied intelligence · VLA · SLAM · legged robots · evolutionary computation · ROS 2 · Python · NixOS
+- [**AlignGrasp**](https://github.com/WallyHao/align-grasp) — a ROS 2 action that uses LiDAR and range sensors to align a gripper and pick up an object.
+- [**RoboMind**](https://github.com/WallyHao/robo-mind) — a simulated robot that follows natural language instructions. A language model breaks each instruction into steps for the robot to execute.
 
 ### sharing
 
