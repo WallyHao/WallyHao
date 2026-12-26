@@ -14,7 +14,8 @@ I was previously a member of the SUSTech Robocon ARES algorithm team, where I ga
 
 ### selected work
 
-- [**Koru**](https://github.com/WallyHao/koru-nixos-dotfiles) — My laptop’s NixOS and Home Manager configuration, covering system services, desktop settings, and development tools.
+- [**Boring**](https://github.com/WallyHao/boring-nixos-config) — My current daily driver. A personal NixOS configuration built around Nix Flakes, Home Manager, and niri, with a consistent Zenwritten color scheme across the desktop and development tools.
+- [**Koru**](https://github.com/WallyHao/koru-nixos-dotfiles) — My previous NixOS configuration, featuring modular Home Manager settings, battery-conscious power management, and independently managed development toolchains.
 - [**luapick**](https://github.com/WallyHao/luapick) — A terminal picker written in Rust. Lua scripts define what to list and which actions to offer, so different command-line tools can share the same search and preview interface.
 
 ### sharing
